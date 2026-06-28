@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donation Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🩸 Blood Donation Management System</h1>
+        <p>Donate Blood, Save Lives</p>
+    </header>
+
+    <div class="container">
+
+        <div class="form-section">
+            <h2>Donor Registration</h2>
+
+            <form id="donorForm">
+
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter Name" required>
+
+                <label>Age</label>
+                <input type="number" id="age" placeholder="Enter Age" min="18" max="65" required>
+
+                <label>Gender</label>
+                <select id="gender" required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Blood Group</label>
+                <select id="bloodGroup" required>
+                    <option value="">Select Blood Group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter Phone Number" required>
+
+                <label>City</label>
+                <input type="text" id="city" placeholder="Enter City" required>
+
+                <button type="submit">Register Donor</button>
+
+            </form>
+        </div>
+
+        <hr>
+
+        <div class="search-section">
+
+            <h2>Search Donors</h2>
+
+            <select id="searchBloodGroup">
+                <option value="">All Blood Groups</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+
+            <button onclick="searchDonors()">Search</button>
+
+        </div>
+
+        <hr>
+
+        <div class="table-section">
+
+            <h2>Registered Donors</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Blood Group</th>
+                        <th>Phone</th>
+                        <th>City</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="donorTable">
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>©️ 2026 Blood Donation Management System | Developed using HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
